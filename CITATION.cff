@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  The algorithms implemented here are due to Lin, Rivera Cardoso and Bondesan.
+  If you use this software, please cite their paper.
+title: "gsemp: compiled message passing for local relaxations of quantum ground-state energies"
+type: software
+authors:
+  - family-names: Dhanani
+    given-names: Esa
+license: MIT
+preferred-citation:
+  type: article
+  title: "Local Relaxation Hierarchies for Quantum Ground State Energies: Convergence Guarantees and Message Passing Algorithms"
+  authors:
+    - family-names: Lin
+      given-names: Sheng-Ku
+    - family-names: Rivera Cardoso
+      given-names: Ricardo
+    - family-names: Bondesan
+      given-names: Roberto
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.40336"
+  url: "https://arxiv.org/abs/2609.40336"

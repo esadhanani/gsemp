@@ -1,0 +1,3 @@
+include LICENSE CITATION.cff README.md
+recursive-include tests *.py
+recursive-include bench *.py *.csv
